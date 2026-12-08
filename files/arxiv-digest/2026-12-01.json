@@ -67,7 +67,25 @@
       },
       "score": 5,
       "kind": "New paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "This paper identifies orbital resonances produced by the conservative gravitational field of a boson cloud around a Kerr black hole. A multiparameter action-angle expansion gives resonance conditions for generic bound orbits, including resonances from a single cloud mode without transitions between cloud states. For the stationary cloud sector, Teukolsky-driven adiabatic inspirals and osculating-geodesic evolutions illustrate a phase-dependent jump in the Carter constant consistent with an analytic jump formula. Maximizing the resonant phase yields azimuthal gravitational-wave dephasing above a reference 0.1 radians for some chosen parameters. The contribution is a distinct environmental resonance mechanism for EMRI modeling. Quantitative forecasts remain conditional on a post-Newtonian cloud metric, weak isolated resonances and an incomplete treatment of coupled orbit–cloud evolution.",
+        "relevance_score": 5,
+        "relevance_reason": "Directly combines EMRIs, environmental effects, resonances, Teukolsky fluxes and generic Kerr orbital dynamics.",
+        "quality_score": 3,
+        "quality_reason": "An analytic jump calculation is compared with orbital evolutions including radiation reaction, supporting the selected weak-resonance example. The post-Newtonian environmental field, phase-maximized benchmark and absence of full coupled waveform inference limit quantitative claims.",
+        "limitations": "Selective text inspection: abstract/introduction, general-formalism jump excerpt, Impact on the orbit and Conclusions. Supplemental weak-resonance tests and full metric construction were not inspected. Stationary-sector examples do not establish cumulative oscillatory effects or detector distinguishability. No visual figure inspection, code execution or independent derivation verification.",
+        "confidence": "low",
+        "evidence_location": "Conclusions, limitations and future extensions.",
+        "evidence_quote": "A fully relativistic treatment of the cloud-induced metric perturbation would also improve the accuracy of the present estimates.",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.33550v1",
+        "fingerprint": "9f6d40da115e2ebfd77ad25cc557b919b34ed0065bf6d24194d72b93ce89dc3d",
+        "generated_at": "2026-12-05T15:41:49.823528+00:00",
+        "relevance_rank": 1,
+        "quality_rank": 6
+      }
     },
     {
       "id": "2611.38926",
@@ -99,7 +117,25 @@
       },
       "score": 4,
       "kind": "New paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "This paper examines how a prescribed perfect-fluid-dark-matter black-hole background affects wave-perturbed light bending and axial ringdown. A mass-dressing estimate makes the lensing cross-term extremely small; a polar perturbation calculation then produces anchor-dependent amplitude corrections, while leaving the horizon-regular solution and final deflection angle unresolved. For ringdown, first-order WKB predicts percent-to-tens-of-percent shifts, with time-domain evolution supporting a substantial shift at one halo strength. A calibrated LISA signal-to-noise estimate suggests favorable remnant masses. The contribution is a paired comparison of these channels within the chosen background model. Its strongest observational claims require caution: WKB benchmark errors are appreciable, the time-domain check is restricted, and the forecast omits degeneracies with remnant mass and spin.",
+        "relevance_score": 5,
+        "relevance_reason": "Direct overlap with environmental effects, gravitational lensing, quasinormal modes and black-hole perturbation theory.",
+        "quality_score": 3,
+        "quality_reason": "Vacuum checks and a separate time-domain calculation support the restricted ringdown result. Unresolved polar boundary conditions, first-order WKB accuracy and a schematic SNR forecast limit confidence in lensing and detectability claims.",
+        "limitations": "Selective text inspection: abstract/introduction, Secs. III.5–III.6 boundary discussion, Secs. IV.2–IV.5 ringdown checks/forecast and Sec. V conclusion. The full polar derivation and matter closure were not verified. No horizon-regular deflection observable or full parameter inference is established. No visual figure inspection, code execution or independent derivation verification.",
+        "confidence": "low",
+        "evidence_location": "Sec. V Discussion and Conclusion, limitation of the LISA forecast.",
+        "evidence_quote": "does not account for correlations between the dark-matter parameter \\lambda and other black hole parameters",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.38926v1",
+        "fingerprint": "aeb93686b9d34ff0f524db07d08f85c2d9802eac4a25c6b64e4b8ff6bd3370d9",
+        "generated_at": "2026-12-05T15:41:49.824048+00:00",
+        "relevance_rank": 2,
+        "quality_rank": 7
+      }
     },
     {
       "id": "2611.35824",
@@ -134,7 +170,25 @@
       },
       "score": 4,
       "kind": "New paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "This methodological study tests an eccentric frequency-domain m-mode scheme using an electric charge in flat spacetime, where analytic regular fields provide a benchmark. Separating time and azimuth leaves two-dimensional elliptic equations with effective sources constructed at two puncture orders. Grid and outer-boundary checks recover the expected convergence, and reconstructed fields agree with the analytic comparison within mode-truncation limits. Increasing puncture order improves accuracy, but source nonsmoothness causes frequency sums to develop slow power-law tails at moderate eccentricity. The contribution is an explicit diagnosis of an obstacle to efficient eccentric self-force calculations and a testbed for remedies. Extrapolation to second-order gravitational perturbations of Kerr remains prospective; this is not an eccentric Kerr waveform or self-force solution.",
+        "relevance_score": 5,
+        "relevance_reason": "Directly targets self-force numerical methods for eccentric EMRIs and future Kerr perturbative waveforms.",
+        "quality_score": 4,
+        "quality_reason": "Analytic flat-space comparisons, grid and boundary refinement, and two puncture orders provide strong checks of the restricted numerical experiment. The evidence supports a convergence diagnosis, while gravitational and curved-background extensions remain untested.",
+        "limitations": "Selective text reading: abstract/introduction, Sec. V numerical checks, V.1 frequency convergence excerpts, V.2 reconstructed-field comparison and Sec. VI conclusions/future work. Simplified electromagnetic flat-space model; finite azimuthal truncation limits total accuracy. No visual figure inspection, code execution or independent derivation verification.",
+        "confidence": "low",
+        "evidence_location": "Sec. V.1 Mode convergence, comparison of frequency sums at different eccentricities.",
+        "evidence_quote": "higher eccentricities involve a clear power-law transition that limits achievable accuracy.",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.35824v1",
+        "fingerprint": "82ebefd7ba6cda0e43a134db7bc21d4960209f9a3a3e9effd6ca29a136925e2f",
+        "generated_at": "2026-12-05T15:41:49.824640+00:00",
+        "relevance_rank": 3,
+        "quality_rank": 1
+      }
     },
     {
       "id": "2611.35107",
@@ -173,7 +227,25 @@
       },
       "score": 4,
       "kind": "New paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "This study examines precession resonances of an inner compact binary whose center of mass follows a bound orbit around a Kerr supermassive black hole. Expanding the tidal interaction for nearly circular, nearly equatorial outer orbits yields resonance coefficients with full spin dependence, including electric and magnetic tidal terms. Numerical evolution of the averaged inner dynamics reproduces spin-dependent shifts and additional polar and mixed radial–polar resonances absent in the Schwarzschild limit. Example systems emit in the LISA band and accumulate substantial cycle differences. The contribution is a richer resonance taxonomy for binary EMRIs. The cycle counts are qualitative waveform proxies: outer radiation reaction is neglected, inner dissipation is leading-order post-Newtonian, and distinguishability requires dedicated waveform inference.",
+        "relevance_score": 5,
+        "relevance_reason": "Directly combines tidal resonances, strong-field Kerr dynamics, binary EMRIs and gravitational-wave phase evolution.",
+        "quality_score": 4,
+        "quality_reason": "Explicit tidal Fourier coefficients, controlled expansion parameters, spin/zero-spin comparisons and numerical orbital tests give substantial support for the new resonance families. Observational conclusions remain qualitative and depend on the assumed hierarchy.",
+        "limitations": "Selective reading: abstract/introduction, setup overview, Sec. V numerical framework and cycle-estimate excerpts, and Sec. VI conclusions. Small outer eccentricity/inclination is used to test the analytic expansion. Outer radiation reaction is omitted and inner dissipation is 2.5PN; no detector likelihood or full waveform is supplied. No visual figure inspection, code execution or independent derivation verification.",
+        "confidence": "low",
+        "evidence_location": "Sec. VI Conclusions, identifying the most restrictive modeling assumption.",
+        "evidence_quote": "GW emission from the outer orbit can be neglected.",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.35107v1",
+        "fingerprint": "12b37f84546d7e44cd7a00eb5ff00399774db606bf80d47b61a6fb1015abd4cd",
+        "generated_at": "2026-12-05T15:41:49.825336+00:00",
+        "relevance_rank": 4,
+        "quality_rank": 2
+      }
     },
     {
       "id": "2611.33295",
@@ -205,7 +277,25 @@
       },
       "score": 4,
       "kind": "New paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "The authors compute axial and coupled polar–fluid quasinormal modes of a black hole in a relativistic Hernquist-type halo. At low compactness, both sectors approximately share an environmental redshift; at higher compactness, their frequencies and overtone ratios depart from a common rescaling. Matching calculations, vacuum benchmarks and refinement checks support parity-dependent splitting within the specified boundary problem, increasing across the sampled overtones. The contribution is a controlled exploration of how matter response can complicate environmental ringdown spectra. A major physical caveat remains: the retained acoustic branch has a density perturbation that diverges at the horizon. Removing it changes the eigenproblem, so robustness in a regular, dynamically viable matter model and observable mode excitation are still unestablished.",
+        "relevance_score": 5,
+        "relevance_reason": "Directly combines environmental effects, quasinormal modes, black-hole perturbations and coupled matter response.",
+        "quality_score": 3,
+        "quality_reason": "Detailed matching, equation residuals, vacuum checks and selected refinement tests support the stated eigenproblem. The divergent horizon acoustic branch, closure dependence and unresolved small gaps substantially limit astrophysical interpretation.",
+        "limitations": "Selective reading: abstract/introduction, Sec. IV.2 matching, Secs. VII–VIII discussion/conclusions and Appendix B.2–B.3 checks. Uncut halo with imposed sound-speed closure; acoustic density diverges at the horizon. Some small-compactness gaps are unresolved or cannot be reassessed from available run records. No visual figure inspection, code execution or independent derivation verification.",
+        "confidence": "low",
+        "evidence_location": "Appendix B.3 Horizon behavior and changes in the matter model.",
+        "evidence_quote": "their density perturbation diverges at the horizon.",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.33295v1",
+        "fingerprint": "2901c8f5b8a048512eb0d8c38e91916bcaa876f7da141dcadfa2e88214395ca8",
+        "generated_at": "2026-12-05T15:41:49.825767+00:00",
+        "relevance_rank": 5,
+        "quality_rank": 8
+      }
     },
     {
       "id": "2611.31172",
@@ -239,7 +329,25 @@
       },
       "score": 4,
       "kind": "New paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "Numerical-relativity simulations show a possible late-inspiral source of eccentricity in initially quasicircular binary neutron stars. In an equal-mass system with large, oppositely directed spins, the retrograde star enters an f-mode tidal resonance. Angular-momentum transfer reduces its spin magnitude, shifts the mode frequency upward and can keep the resonance active as the orbital frequency rises. Eccentricity grows from roughly 7×10⁻⁴ to 4×10⁻³ during the adjustment. Two resolutions, isolated-star mode calculations and additional solver comparisons support the example and its resonance-locking interpretation. The contribution is a warning that late eccentricity need not reflect formation history. Its prevalence is unknown: the demonstrated configuration is unusually rapidly spinning, uses one equation of state and does not establish detector measurability.",
+        "relevance_score": 5,
+        "relevance_reason": "Direct overlap with tidal resonance, gravitational waves, relativistic hydrodynamics and neutron-star mode dynamics.",
+        "quality_score": 4,
+        "quality_reason": "Full relativistic evolutions, two resolutions, independent isolated-star mode frequencies and additional Riemann-solver checks support the restricted example. Parameter-space coverage is narrow and the locking model remains a simplified interpretation.",
+        "limitations": "Selective reading: abstract/introduction, Physical setup, Introduction of the eccentricity, Tidal resonance locking excerpts, Outlook and Appendices A–B. One equal-mass, high-spin SLy configuration; high-frequency initial-data contamination is filtered. Two-resolution agreement does not establish a full error budget or population frequency. No visual figure inspection, simulation execution or independent derivation verification.",
+        "confidence": "low",
+        "evidence_location": "Outlook, limitation of the resonance-locking model.",
+        "evidence_quote": "Further numerical simulations with different binary parameters would be required to assess the robustness of the model.",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.31172v1",
+        "fingerprint": "0aa529b4673f336d153a836cf9bb5be31ccc4bc26b61651b72cd5b258854c6b8",
+        "generated_at": "2026-12-05T15:41:49.826117+00:00",
+        "relevance_rank": 6,
+        "quality_rank": 3
+      }
     },
     {
       "id": "2512.21328",
@@ -272,7 +380,24 @@
       },
       "score": 3,
       "kind": "Updated paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "The abstract describes a pedagogical review connecting gravitational-wave theory, cosmology and detection. It begins with linearized general relativity, polarizations and wave properties, then relates radiation to the Weyl tensor and asymptotic energy and angular momentum. The cosmological sections cover propagation in an expanding universe, inflationary vacuum waves, adiabatic modes and consistency relations, including connections to the integrated Sachs–Wolfe effect. A broad observational survey spans microwave-background polarization, pulsar timing, laser interferometers and resonant cavities, alongside astrophysical and cosmological source mechanisms. Its stated contribution is a unified learning framework across these topics. The abstract alone does not establish the accuracy or depth of individual derivations, completeness of coverage or treatment of the rapidly evolving observational literature.",
+        "relevance_score": 3,
+        "relevance_reason": "Broadly relevant to gravitational waves and geometric radiation theory, but less directly targeted to the selected EMRI, self-force and environmental-resonance research interests.",
+        "quality_score": null,
+        "quality_reason": "The full review exceeds the prepared-text limit, leaving only an abstract. Derivations, source coverage and technical accuracy cannot be assessed from that evidence.",
+        "limitations": "Abstract only. No full-paper sections, references, equations or figures inspected; the summary reports the advertised scope without evaluating the review’s technical treatment.",
+        "confidence": "low",
+        "evidence_location": "Abstract only.",
+        "evidence_quote": "",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "Abstract only: full text exceeds review limit",
+        "source_url": "https://arxiv.org/abs/2512.21328v2",
+        "fingerprint": "dd9e77e5bc1dfec0e073767504b3c05c0635941d4767174533ac847819e54306",
+        "generated_at": "2026-12-05T15:41:49.826160+00:00",
+        "relevance_rank": 10
+      }
     },
     {
       "id": "2611.39827",
@@ -315,7 +440,25 @@
       },
       "score": 3,
       "kind": "New paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "This study turns high-frequency LIGO data into a testbed for persistent narrow-band signals by characterizing instrumental features between 2 and 5 kHz. Detector-specific maps identify suspension harmonics and optical-control structures, while complementary cross-correlation, coherence-time and spectral analyses search for scalar, vector and tensor ultralight-dark-matter signals. Follow-up rejects the remaining outliers under the assumed virialized-halo model, and the paper reports upper limits on the corresponding couplings. The contribution is both a high-frequency noise reference and a demonstration of why persistence alone does not establish a physical signal. Its conclusions are specific to the selected O4a data, pipeline frequency ranges and dark-matter response model; other gravitational-wave sources require different consistency tests and signal evolution models.",
+        "relevance_score": 4,
+        "relevance_reason": "Useful for gravitational-wave observations and persistent-source searches, including boson-cloud applications, though detector characterization and dark-matter couplings are less central than EMRI dynamics.",
+        "quality_score": 4,
+        "quality_reason": "Real two-detector data, explicit candidate progression, complementary coherence/spectral tests and calibration-aware selection support the null-search interpretation. The review has not independently checked the upper-limit coverage or reproduced the pipeline calculations.",
+        "limitations": "Selective text reading: abstract/introduction, candidate progression/follow-up excerpts, Sec. 6 Discussion and Appendix A.1–A.2 opening. Detailed likelihood and limit constructions were not fully inspected. Results depend on halo coherence/response assumptions and differing pipeline bands. No visual figure inspection, data reanalysis or independent statistical-coverage verification.",
+        "confidence": "low",
+        "evidence_location": "Sec. 6 Discussion, instrumental features versus persistent physical signals.",
+        "evidence_quote": "Persistence alone is insufficient to identify such a signal",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.39827v1",
+        "fingerprint": "0c112f7a6fe662e5e1328a992de38e6c2337078de2a0200d49ee209e6f0299d6",
+        "generated_at": "2026-12-05T15:41:49.826612+00:00",
+        "relevance_rank": 9,
+        "quality_rank": 4
+      }
     },
     {
       "id": "2611.39472",
@@ -348,7 +491,25 @@
       },
       "score": 3,
       "kind": "New paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "This paper develops a covariant scalar–tensor effective theory containing selected scalar–curvature interactions through mass dimension eight. Perturbative static and slowly rotating backgrounds are constructed, and coupled perturbation equations on static backgrounds yield scalar-led and gravitational-led fundamental quadrupolar modes. Some interactions change the spectrum without changing the static geometry at the retained order, showing that geometry alone does not determine ringdown. Light-scalar expansions and heavy-scalar matching connect the results to distinct low-energy regimes, while mode mixing and matter coupling determine possible tensor and breathing contributions. The contribution is a structured map from interactions to backgrounds, spectra and polarizations. It remains perturbative: rotating spectra, intermediate scalar masses, higher modes and realistic excitation amplitudes require further treatment.",
+        "relevance_score": 5,
+        "relevance_reason": "Directly addresses black-hole perturbation theory, quasinormal modes, ringdown polarizations and effective-theory departures from GR.",
+        "quality_score": 4,
+        "quality_reason": "Explicit coupled-mode construction, perturbative frequency calculations, heavy-scalar matching to pure-gravity results and stated validity criteria provide substantial theoretical support. The extensive algebra and truncation convergence were not independently reproduced in this selective review.",
+        "limitations": "Selective reading: abstract/introduction and scope, Sec. IV series-frequency method excerpts, Sec. VII polarization/mixing excerpt, Sec. VIII Summary and Appendix F.1 validity criteria. Static fundamental quadrupolar spectra only; independent pure-curvature couplings are set to zero. Full operator-basis derivations and numerical root convergence were not verified. No visual figure inspection or code execution.",
+        "confidence": "low",
+        "evidence_location": "Appendix F.1 Classical expansion criteria.",
+        "evidence_quote": "Higher overtones or larger \\ell can probe shorter scales and require a separate validity check.",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.39472v1",
+        "fingerprint": "d7a1841db199785c82dc952c60c3f5efb70d7eb854b7b08ea9f44864b5175898",
+        "generated_at": "2026-12-05T15:41:49.827660+00:00",
+        "relevance_rank": 7,
+        "quality_rank": 5
+      }
     },
     {
       "id": "2611.16914",
@@ -382,7 +543,25 @@
       },
       "score": 3,
       "kind": "Updated paper",
-      "match_reason": "Topic match"
+      "match_reason": "Topic match",
+      "ai_review": {
+        "summary": "This updated study characterizes repeated lensing of continuous gravitational waves from a source orbiting a spinning supermassive black hole. Lense–Thirring precession periodically makes the orbit nearly edge-on, creating short lensing blasts grouped into recurring trains. Analytic relations connect their duration, spacing and mean magnification to orbital geometry. A neutron-star example near Sagittarius A* illustrates how a dedicated timing model could reveal the pattern, while the short duty cycle barely improves integrated detection sensitivity. The contribution is a distinctive timing signature and a practical distinction between finding the continuous source and identifying its lensing. Prospects remain conditional on a rare suitable neutron star, accurate Doppler tracking, weak-field/geometric-optics approximations and search thresholds that omit orbital trial factors.",
+        "relevance_score": 5,
+        "relevance_reason": "Directly addresses gravitational-wave lensing, relativistic precession and compact objects orbiting massive black holes.",
+        "quality_score": 3,
+        "quality_reason": "Analytic timescales, mean-gain calculations and explicit search/approximation discussions support the geometric mechanism. Source rarity, timing-model dependence and indicative detection statistics limit observational forecasts.",
+        "limitations": "Selective text reading: abstract/introduction, weak-field orbital setup, Secs. IX–XI and Appendices C–D. Circular-orbit/geometric-optics approximations and a favorable neutron-star example; expected counts are below unity before spin restrictions. Coherent SNR and semi-coherent significance must be distinguished, and orbital search trials are omitted. No visual figure inspection, code execution or independent derivation verification.",
+        "confidence": "low",
+        "evidence_location": "Appendix C.2 Semi-coherent search, limitation of the indicative significance threshold.",
+        "evidence_quote": "does not include trial factors from searching over the orbit.",
+        "model": "ChatGPT/Codex (model not reported)",
+        "source": "HTML paper text",
+        "source_url": "https://arxiv.org/html/2611.16914v2",
+        "fingerprint": "0da5f085e0762ebaa28e0fe7d3c2e3bf4f6580865aa761012805908981cd0c31",
+        "generated_at": "2026-12-05T15:41:49.828011+00:00",
+        "relevance_rank": 8,
+        "quality_rank": 9
+      }
     },
     {
       "id": "2611.36133",
@@ -6971,9 +7150,9 @@
     }
   ],
   "ai_reviews": {
-    "status": "Awaiting ChatGPT/Codex reviews",
+    "status": "Reviews attached",
     "requested": 10,
-    "completed": 0,
-    "quality_assessed": 0
+    "completed": 10,
+    "quality_assessed": 9
   }
 }
